@@ -1,0 +1,6 @@
+@echo off
+echo Activando entorno virtual...
+call venv\Scripts\activate.bat
+
+echo Iniciando servidor FastAPI...
+uvicorn app.main:app --reload --port 8000

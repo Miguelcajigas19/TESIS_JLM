@@ -1,0 +1,2 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\MIGUEL\\Desktop\\TESIS-main']
+ERROR:    [WinError 10013] Intento de acceso a un socket no permitido por sus permisos de acceso
